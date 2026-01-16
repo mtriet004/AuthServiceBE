@@ -1,0 +1,42 @@
+### Maven ###
+HELP.md
+target/
+
+### STS / Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+out/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+
+### VS Code ###
+.vscode/
+
+### Security & Local Config ###
+.env
+secret.properties
+
+### Logs ###
+*.log
+
+### OS System Files (Nên có) ###
+.DS_Store
+Thumbs.db
